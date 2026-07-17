@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#C75032</color>
+    <color name="brand">#155E63</color>
+    <color name="brand_dark">#0B3B3F</color>
+    <color name="surface">#F6F7F3</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/brand_dark</item>
+        <item name="android:navigationBarColor">@color/brand_dark</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+</resources>
