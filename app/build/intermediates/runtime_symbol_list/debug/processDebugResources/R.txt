@@ -1,6 +1,0 @@
-int color accent 0x7f010000
-int color brand 0x7f010001
-int color brand_dark 0x7f010002
-int color surface 0x7f010003
-int drawable ic_launcher 0x7f020000
-int style AppTheme 0x7f030000

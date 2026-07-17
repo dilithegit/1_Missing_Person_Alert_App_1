@@ -1,8 +1,0 @@
-com.example.missingpersonalert.app-pngs-0 C:\Users\fatma\Documents\missingpeoplealert\app\build\generated\res\pngs\debug
-com.example.missingpersonalert.app-updated_navigation_xml-1 C:\Users\fatma\Documents\missingpeoplealert\app\build\generated\updated_navigation_xml\debug
-com.example.missingpersonalert.app-packageDebugResources-2 C:\Users\fatma\Documents\missingpeoplealert\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.missingpersonalert.app-packageDebugResources-3 C:\Users\fatma\Documents\missingpeoplealert\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.missingpersonalert.app-debug-4 C:\Users\fatma\Documents\missingpeoplealert\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.missingpersonalert.app-debug-5 C:\Users\fatma\Documents\missingpeoplealert\app\src\debug\res
-com.example.missingpersonalert.app-main-6 C:\Users\fatma\Documents\missingpeoplealert\app\src\main\res
-gradleHome-0 C:\Users\fatma\.gradle

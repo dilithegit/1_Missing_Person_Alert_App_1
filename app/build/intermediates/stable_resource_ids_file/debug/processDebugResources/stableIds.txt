@@ -1,6 +1,0 @@
-com.example.missingpersonalert:style/AppTheme = 0x7f030000
-com.example.missingpersonalert:drawable/ic_launcher = 0x7f020000
-com.example.missingpersonalert:color/surface = 0x7f010003
-com.example.missingpersonalert:color/brand_dark = 0x7f010002
-com.example.missingpersonalert:color/brand = 0x7f010001
-com.example.missingpersonalert:color/accent = 0x7f010000

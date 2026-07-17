@@ -1,7 +1,0 @@
-com.example.missingpersonalert
-color accent
-color brand
-color brand_dark
-color surface
-drawable ic_launcher
-style AppTheme
